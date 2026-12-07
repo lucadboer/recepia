@@ -34,13 +34,13 @@
     "format": "biome format --write ."
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.6.0",
-    "@googleapis/calendar": "^20.1.0",
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@googleapis/calendar": "^20.2.0",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.301.0",
-    "@opentelemetry/instrumentation": "^0.301.0",
-    "@opentelemetry/instrumentation-pg": "^0.78.0",
-    "@opentelemetry/resources": "^3.1.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
+    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/instrumentation-pg": "^0.79.1",
+    "@opentelemetry/resources": "^3.1.2",
     "@opentelemetry/sdk-trace-node": "^2.12.0",
     "pg": "^8.23.1",
     "pino": "^10.4.0"
